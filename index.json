@@ -1,0 +1,27 @@
+{
+  "name": "alaki paca VPM Repository",
+  "id": "com.alakipaca.vpm",
+  "url": "https://alakipaca.github.io/vpm/index.json",
+  "author": "alaki paca",
+  "packages": {
+    "com.alakipaca.enzan": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.alakipaca.enzan",
+          "displayName": "円斬ギミック (Enzan Gimmick)",
+          "version": "1.0.0",
+          "unity": "2022.3",
+          "description": "アバターが大の字で寝転がり、光る円盤になって空中でクルクル回るギミック。NDMF による非破壊ビルド。",
+          "author": { "name": "alaki paca" },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.7.0",
+            "nadena.dev.ndmf": ">=1.13.0",
+            "nadena.dev.modular-avatar": ">=1.12.0"
+          },
+          "url": "https://github.com/alakipaca/vpm/releases/download/enzan-1.0.0/com.alakipaca.enzan-1.0.0.zip",
+          "zipSHA256": "a098a0985000355c9633a0fc438d8781f1ac55edd2901298f13a3d910ad16cd4"
+        }
+      }
+    }
+  }
+}
